@@ -1,0 +1,49 @@
+'use client';
+
+import Link from 'next/link';
+import Footer from '../../component/footer/page';
+import NavbarFitur from '../../component/navbarlayanan/page';
+
+export default function PelayananKB() {
+  return (
+    <div>
+      {/* Header */}
+      <NavbarFitur/>
+      {/* Wrapper untuk memastikan semua elemen di tengah */}
+      <div className="flex flex-col items-center justify-center w-full min-h-screen bg-[#FFD476] p-4">
+      {/* Jam Pelayanan */}
+      <div className="bg-[#EED9A3] w-full max-w-md mt-6 p-6 rounded-lg text-center shadow-lg">
+        <h2 className="text-lg font-semibold">Jam Pelayanan</h2>
+        <div className="bg-gray-200 p-4 mt-2 rounded-md shadow-md">
+          <p>➡ Senin s/d Kamis : 07.30 - 14.00</p>
+          <p>➡ Jumat : 07.00 - 10.30</p>
+          <p>➡ Sabtu : 07.30 - 13.00</p>
+        </div>
+      </div>
+
+      {/* Tombol Daftar & Pembatalan */}
+      <div className="flex space-x-4 mt-6">
+        <Link href="/component/daftaronline">
+          <button className="bg-green-500 text-white px-6 py-2 rounded-md flex items-center shadow-md">
+            Daftar Online 📋
+          </button>
+        </Link>
+        <Link href="/component/cancelantrian">
+          <button className="bg-blue-500 text-white px-6 py-2 rounded-md flex items-center shadow-md">
+            Pembatalan Antrian ❌
+          </button>
+        </Link>
+      </div>
+
+      {/* Banner */}
+      <div className="mt-6">
+        <img src="https://res.cloudinary.com/dvafjsboi/image/upload/v1741578786/dokter_nwyl2b.png" 
+            alt="Banner Puskesmas Kabat" 
+            className="rounded-lg shadow-lg max-w-full" />
+      </div>
+      </div>
+
+      <Footer/>
+    </div>
+  );
+}
